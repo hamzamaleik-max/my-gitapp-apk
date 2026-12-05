@@ -1,4 +1,4 @@
-package com.myapp.webapp
+package com.mpapp.webapp
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
